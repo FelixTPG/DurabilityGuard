@@ -1,0 +1,7 @@
+{
+  "key.category.durabilityguard.main": "Durability Guard",
+  "key.durabilityguard.toggle": "Werkzeugschutz umschalten",
+  "message.durabilityguard.blocked": "%s ist geschützt – nur noch %s/%s Haltbarkeit!",
+  "message.durabilityguard.enabled": "Durability Guard: Werkzeugschutz AN",
+  "message.durabilityguard.disabled": "Durability Guard: Werkzeugschutz AUS – Werkzeuge können kaputtgehen!"
+}

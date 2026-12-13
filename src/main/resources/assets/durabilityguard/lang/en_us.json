@@ -1,0 +1,7 @@
+{
+  "key.category.durabilityguard.main": "Durability Guard",
+  "key.durabilityguard.toggle": "Toggle tool protection",
+  "message.durabilityguard.blocked": "%s is protected – only %s/%s durability left!",
+  "message.durabilityguard.enabled": "Durability Guard: tool protection ON",
+  "message.durabilityguard.disabled": "Durability Guard: tool protection OFF – tools can break!"
+}
