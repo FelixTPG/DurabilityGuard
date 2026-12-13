@@ -4,7 +4,14 @@
   "version": "${version}",
   "name": "Durability Guard",
   "description": "Stops tools from breaking on their last durability point and shows a red world-border-style warning when a held tool runs low. Deliberate 1/1 adventure-map tools are left alone.",
-  "authors": ["xilef.dev"],
+  "authors": [
+    {
+      "name": "FelixTPG",
+      "contact": {
+        "homepage": "https://github.com/FelixTPG"
+      }
+    }
+  ],
   "contact": {
     "sources": "https://github.com/FelixTPG/DurabilityGuard",
     "issues": "https://github.com/FelixTPG/DurabilityGuard/issues"

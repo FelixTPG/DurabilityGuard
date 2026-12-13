@@ -15,15 +15,7 @@ The server does not need the mod.
 
 ## Installation
 
-There are no prebuilt downloads yet, so build the jar yourself (needs JDK 25 or newer):
-
-```bash
-git clone https://github.com/FelixTPG/DurabilityGuard.git
-cd DurabilityGuard
-./gradlew build
-```
-
-Copy `build/libs/durability-guard-1.0.1+26.3.jar` into your `mods` folder.
+Download the jar from the [latest release](https://github.com/FelixTPG/DurabilityGuard/releases/latest) and copy it into your `mods` folder.
 
 ## Features
 
@@ -89,3 +81,15 @@ The mod ignores:
 ## How it works
 
 Durability is charged by the server, so the mod stops an action before the client sends its packet. The client does not know the cost in advance, which is why the rules of Minecraft 26.3 are repeated in [`ToolGuard`](src/main/java/dev/xilef/durabilityguard/ToolGuard.java). They have to be checked again for every new Minecraft version.
+
+## Development
+
+Building needs JDK 25 or newer. The jar ends up in `build/libs`:
+
+```bash
+./gradlew build
+```
+
+This also runs the tests, which send clicks through the real Minecraft client code and check whether a packet would reach the server.
+
+Every push to `main` that changes more than Markdown files is tested, built and published as a new release. The patch version counts up on its own. For a bigger step, raise `mod_version` in `gradle.properties`.
